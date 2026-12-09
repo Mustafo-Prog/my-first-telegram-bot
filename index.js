@@ -1,4 +1,5 @@
 const { default: TelegramBot } = require("node-telegram-bot-api");
+const dotenv = require("dotenv").config();
 const foods = require("./menu");
 const emojis = {
   pizza: "🍕",
