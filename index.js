@@ -104,6 +104,9 @@ bot.on("callback_query", (query) => {
 
 bot.on("callback_query", (query) => {
   const category = query.data;
+
+  if (!Array.isArray(foods[category])) return;
+  
   const chatId = query.message.chat.id;
 
   const buttons = [];
